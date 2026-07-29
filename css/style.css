@@ -1,0 +1,194 @@
+@font-face {
+    font-family: "Amiri";
+    src: url("../font/Amiri-Regular.ttf");
+}
+
+@font-face {
+    font-family: "poppins";
+    src: url(../font/Poppins-Regular.ttf);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --white: #FFFFFF;
+    --black: #0D0D0D;
+    --green: #95A986;
+    --font-family: "Roboto condensed";
+    --Bfont: "Amiri";
+    --grey:#F6F6F6;
+    --d_g:#556B2F;
+
+}
+
+body {
+    background-color: var(--white);
+    font: var(--font-family);
+}
+
+/* top-bar */
+.top-bar {
+    background-color: #0D0D0D;
+    color: #FFFFFF;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+/* Navbar custom */
+.custom-navbar {
+    position: absolute;
+    top: 28px; 
+    left: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.custom-navbar .navbar-brand {
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #FFFFFF;
+}
+
+.custom-navbar .nav-link {
+    color: #FFFFFF;
+    font-weight: 500;
+    margin-left: 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.custom-navbar .nav-link:hover, 
+.custom-navbar .nav-link.active {
+    opacity: 0.75;
+}
+
+/* Hero Banner Section */
+.hero-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('../images/modern-gray-living-room-interior\ 1.png') no-repeat center center/cover;
+    height: 85vh;
+    position: relative;
+}
+
+/* CenteredCard */
+.hero-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    max-width: 650px;
+    width: 100%;
+}
+
+.hero-title {
+    font-size: 58PX;
+    font-weight: 600;
+    color: #0D0D0D;
+}
+
+.hero-para{
+    color: #0D0D0D;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+/* Custom Button */
+.custom-btn {
+    background-color:var(--green);
+    color: #ffffff;
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease;
+}
+
+.custom-btn:hover {
+    background-color: var(--green);
+    color: #ffffff;
+}
+
+/* Section Head*/
+.section-sub {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    color: var(--green);
+}
+
+.diamond-icon {
+    color: #95A986;
+    font-size: 10px;
+    margin-right: 4px;
+}
+
+.section-title {
+    font-size: ;
+    font-weight: 600;
+    color: #0D0D0D;
+}
+
+/* About Us Section*/
+.about-img-large {
+    border-radius: 20px 20px 80px 20px;
+    height: 380px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.about-img-small {
+    border-radius: 20px 20px 20px 40px;
+    height: 280px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Advantages Section_Icons */
+.advantages-section {
+    background-color: #f9f9f9 ;
+}
+
+.icon-box {
+    width: 75px;
+    height: 75px;
+    background-color: #dce4d4; 
+    color: var(--green);
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.advantage-card:hover .icon-box {
+    background-color: #556B2F;
+    color: #FFFFFF;
+    /* transform: translateY(-5px); */
+}
+
+.advantage-card h3 {
+    font-size: 20px;
+    color: #222222;
+}
+/* our mission */
+.our_mission{
+    background-color: var(--grey);
+}
+
+
+
+
+
+
+/* footer */
+input {
+    border-radius: 8px; /* Rounded corners */
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+.ul_items{
+    list-style: none;
+    
+}
+li{
+    margin: 12px;
+    
+}
+a{
+    color: rgb(172, 165, 165);
+}
